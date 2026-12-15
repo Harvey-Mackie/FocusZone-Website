@@ -1,7 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import BrandLogo from './BrandLogo';
-import { CONTACT_EMAIL, MAILTO_CONTACT } from './config';
+import { MAILTO_CONTACT } from './config';
 
 function Terms() {
   return (
@@ -63,7 +63,7 @@ function Terms() {
         <p>These Terms shall be governed by and construed in accordance with the laws of the jurisdiction in which the App developer is based, without regard to conflict of law principles.</p>
 
         <h2>12. Contact Us</h2>
-        <p>If you have any questions about these Terms, please contact us at <a href={MAILTO_CONTACT}>{CONTACT_EMAIL}</a>.</p>
+        <p>If you have any questions about these Terms, please <a href={MAILTO_CONTACT}>email support</a>.</p>
       </main>
 
       <footer className="privacy-footer">

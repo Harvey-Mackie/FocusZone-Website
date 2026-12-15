@@ -258,15 +258,11 @@ summary:focus-visible,
     color: #000000;
   }
 
-  .app a[href]::after {
+  .app a[href]:not([href^="mailto:"])::after {
     content: " (" attr(href) ")";
     font-size: 0.85rem;
     color: #333333;
     word-break: break-all;
-  }
-
-  .app a[href^="mailto:"]::after {
-    content: " (" attr(href) ")";
   }
 
   .privacy-footer {
