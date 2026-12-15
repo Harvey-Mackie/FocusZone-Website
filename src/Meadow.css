@@ -1,0 +1,417 @@
+.garden {
+  --ink: #163f32;
+  --paper: #faf8ee;
+  --accent: #437453;
+  --line: #203b332b;
+  background: var(--paper);
+  color: var(--ink);
+  font:
+    16px/1.5 -apple-system,
+    BlinkMacSystemFont,
+    'Segoe UI',
+    sans-serif;
+  min-height: 100vh;
+  overflow: hidden;
+}
+.garden * {
+  box-sizing: border-box;
+}
+.garden :is(h1, h2, p) {
+  margin: 0;
+}
+.garden button {
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+  border: 0;
+  background: none;
+  padding: 0;
+}
+.garden button:hover {
+  opacity: 0.75;
+}
+.garden :is(header, footer),
+.wrap,
+.strip {
+  width: min(1160px, 88%);
+  margin: auto;
+}
+.garden :is(header, footer),
+.garden header b,
+.transport,
+.tag,
+.garden dialog div {
+  display: flex;
+  align-items: center;
+}
+.garden :is(header, footer),
+.garden dialog div {
+  justify-content: space-between;
+}
+.garden header {
+  height: 86px;
+  position: relative;
+  z-index: 1;
+}
+.garden header b {
+  font-size: 26px;
+  letter-spacing: -1.2px;
+  gap: 7px;
+}
+.garden header button,
+.garden dialog button {
+  border: 1px solid var(--line);
+  border-radius: 30px;
+  padding: 9px 18px;
+  font-size: 14px;
+  font-weight: 550;
+}
+.garden footer {
+  border-top: 1px solid var(--line);
+  font-size: 13px;
+  padding: 26px 0 35px;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+.garden h1,
+.strip b {
+  font:
+    normal clamp(68px, 7.9vw, 120px) / 0.96 Georgia,
+    serif;
+  letter-spacing: -0.063em;
+}
+.garden em {
+  color: var(--accent);
+  font-weight: 400;
+}
+.garden p {
+  font-size: clamp(17px, 1.42vw, 21px);
+  line-height: 1.55;
+  max-width: 430px;
+  margin: 26px 0 32px;
+  letter-spacing: -0.018em;
+}
+
+.strip .step-name {
+  font-size: 11px;
+  font-weight: 650;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  pointer-events: none;
+}
+.meadow {
+  overflow: clip;
+  position: relative;
+  background: linear-gradient(#faf8ee, #f9efd9);
+}
+.land {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+.wrap {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  position: relative;
+}
+.meadow .wrap {
+  min-height: clamp(630px, 79vh, 820px);
+  padding: 25px 0 90px;
+}
+.stage {
+  display: grid;
+  place-items: center;
+  position: relative;
+}
+.tag {
+  position: absolute;
+  bottom: -6%;
+  white-space: nowrap;
+  pointer-events: none;
+  padding: 13px 20px 13px 14px;
+  gap: 8px;
+  background: #fffef7;
+  border-radius: 30px;
+  box-shadow: 0 15px 40px #122b251f;
+  font-size: 15px;
+  font-weight: 600;
+  animation: appear 0.5s both;
+}
+.tag svg {
+  width: 25px;
+}
+.garden .transport {
+  gap: 8px;
+  flex-wrap: wrap;
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+.transport button {
+  height: 42px;
+  min-width: 42px;
+  border-radius: 30px;
+  border: 1px solid var(--line);
+  font-size: 19px;
+}
+.transport .primary {
+  background: var(--ink);
+  color: var(--paper);
+  padding: 0 21px;
+  font-size: 14px;
+  height: 50px;
+  font-weight: 600;
+  margin-right: 7px;
+}
+.transport span {
+  padding: 0 3px;
+  white-space: nowrap;
+}
+.strip {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 32px;
+  padding: 60px 0;
+}
+.strip button {
+  text-align: left;
+  font-size: 15px;
+  line-height: 1.6;
+  align-self: start;
+  border-top: 2px solid var(--line);
+  padding-top: 18px;
+}
+.strip button[aria-pressed='true'] {
+  border-color: #dc8050;
+}
+.strip b {
+  display: block;
+  font-size: 27px;
+  line-height: 1.1;
+  margin: 15px 0;
+}
+.device {
+  position: relative;
+  width: clamp(242px, 30vh, 300px);
+  background: #f8f7f3;
+  border: 6px solid #141916;
+  border-radius: 16% / 7.5%;
+  box-shadow:
+    0 0 0 2px #9a9c93,
+    0 2px 0 3px #383f36,
+    0 28px 42px -10px #0b261d4f;
+  overflow: hidden;
+  align-self: center;
+}
+.device img {
+  width: 100%;
+  aspect-ratio: 430/932;
+  object-fit: contain;
+  display: block;
+  animation: appear 0.45s both;
+}
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.garden dialog {
+  background: var(--paper);
+  color: var(--ink);
+  border: none;
+  border-radius: 26px;
+  padding: 20px;
+  width: min(390px, 94vw);
+  max-height: 94dvh;
+}
+.garden dialog::backdrop {
+  background: #081b16ad;
+}
+.garden dialog article {
+  display: flex;
+  gap: 15px;
+  margin-top: 15px;
+}
+.garden dialog img {
+  width: min(28vh, 66vw);
+  margin-bottom: 14px;
+  border-radius: 20px;
+}
+.garden dialog button {
+  padding: 7px 12px;
+}
+.garden header .brand-logo {
+  width: 36px;
+  height: 36px;
+}
+.garden .tag {
+  left: 50%;
+  transform: translateX(-50%);
+  animation-name: caption;
+}
+@keyframes caption {
+  from {
+    opacity: 0;
+    transform: translate(-50%, 12px);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
+}
+.garden dialog article,
+.garden dialog div:last-child {
+  justify-content: center;
+}
+.garden dialog p {
+  font-size: 15px;
+  margin: 12px 0;
+}
+.garden footer nav {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+.garden footer a {
+  color: inherit;
+  text-underline-offset: 3px;
+}
+.garden footer a:hover {
+  color: var(--accent);
+}
+@media (max-width: 1000px) {
+  .meadow .wrap {
+    width: 92%;
+    grid-template-columns: 1.1fr 1fr;
+  }
+  .strip {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media (max-width: 800px) {
+  .garden header {
+    height: 70px;
+  }
+  .garden header b {
+    font-size: 22px;
+  }
+  .garden header button {
+    font-size: 13px;
+    padding: 7px 14px;
+  }
+  .meadow .wrap {
+    display: flex;
+    flex-direction: column;
+    width: 90%;
+    padding: 16px 0 88px;
+    gap: 25px;
+  }
+  .lead {
+    text-align: center;
+  }
+  .garden h1 {
+    font-size: clamp(53px, 12vw, 78px);
+  }
+  .lead h1 br {
+    display: none;
+  }
+  .garden .lead p {
+    font-size: 17px;
+    margin: 17px auto 22px;
+    max-width: 365px;
+  }
+  .garden .transport {
+    justify-content: center;
+    gap: 5px;
+  }
+  .transport .primary {
+    margin: 0;
+    padding: 0 15px;
+    height: 44px;
+  }
+  .transport button {
+    min-width: 36px;
+    height: 36px;
+    font-size: 17px;
+  }
+  .land {
+    height: 67%;
+    width: 170%;
+    left: -63%;
+  }
+  .device {
+    width: 215px;
+  }
+  .tag {
+    padding: 9px 13px;
+    font-size: 13px;
+  }
+  .strip {
+    padding: 36px 0;
+    gap: 20px;
+  }
+  .strip b {
+    font-size: 23px;
+  }
+  .strip button {
+    font-size: 14px;
+  }
+}
+@media (max-width: 440px) {
+  .lead h1 br {
+    display: block;
+  }
+  .strip {
+    grid-template-columns: 1fr;
+  }
+  .garden footer {
+    display: grid;
+    gap: 14px;
+  }
+  .garden .transport {
+    font-size: 11px;
+  }
+  .transport .primary {
+    font-size: 13px;
+  }
+  .garden dialog {
+    padding: 14px;
+  }
+}
+@media (max-width: 365px) {
+  .transport .primary {
+    padding: 0 9px;
+  }
+  .garden .transport {
+    gap: 3px;
+  }
+  .transport button {
+    min-width: 33px;
+  }
+  .garden header b {
+    font-size: 20px;
+    gap: 3px;
+  }
+  .garden header button {
+    padding: 7px 10px;
+  }
+  .garden header .brand-logo {
+    width: 28px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .garden * {
+    animation: none !important;
+    transition: none !important;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}

@@ -40,7 +40,7 @@ function Waitlist() {
           },
           body: JSON.stringify({
             email: trimmed,
-            message: 'Add me to the ZenZone waitlist.',
+            message: 'Add me to the FocusZone waitlist.',
           }),
         });
         if (response.ok) {
@@ -54,8 +54,8 @@ function Waitlist() {
     }
 
     const copied = await copyToClipboard(trimmed);
-    const mailto = `mailto:${CONTACT_EMAIL}?subject=ZenZone%20Waitlist&body=${encodeURIComponent(
-      `Hi ZenZone team,\\n\\nPlease add me to the ZenZone waitlist.\\n\\nEmail: ${trimmed}\\n\\nThanks!`
+    const mailto = `mailto:${CONTACT_EMAIL}?subject=FocusZone%20Waitlist&body=${encodeURIComponent(
+      `Hi FocusZone team,\\n\\nPlease add me to the FocusZone waitlist.\\n\\nEmail: ${trimmed}\\n\\nThanks!`
     )}`;
 
     setLoading(false);
@@ -74,7 +74,7 @@ function Waitlist() {
       <nav className="navbar" aria-label="Main navigation">
         <div className="nav-brand">
           <BrandLogo />
-          <Link to="/" className="nav-title">ZenZone</Link>
+          <Link to="/" className="nav-title">FocusZone</Link>
         </div>
       </nav>
 
@@ -82,7 +82,7 @@ function Waitlist() {
         <div className="hero-badge">Coming soon to the App Store</div>
         <h1 className="waitlist-title">Be the first to find focus.</h1>
         <p className="waitlist-description">
-          ZenZone is launching soon. Leave your email and we'll let you know the moment it's available on the App Store.
+          FocusZone is launching soon. Leave your email and we'll let you know the moment it's available on the App Store.
         </p>
 
         {submitted ? (
@@ -99,7 +99,7 @@ function Waitlist() {
                 </a>
               </>
             ) : (
-              <p>Thanks! You're on the list. We'll email you at {email} as soon as ZenZone is available.</p>
+              <p>Thanks! You're on the list. We'll email you at {email} as soon as FocusZone is available.</p>
             )}
           </div>
         ) : (
@@ -125,7 +125,8 @@ function Waitlist() {
 
       <footer className="site-footer">
         <div className="footer-bottom">
-          <p>© {new Date().getFullYear()} ZenZone. All rights reserved.</p>
+          <Link to="/support">Support</Link>
+          <p>© {new Date().getFullYear()} FocusZone. All rights reserved.</p>
         </div>
       </footer>
     </div>

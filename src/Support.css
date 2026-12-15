@@ -1,0 +1,33 @@
+.support-page {
+  max-width: 32rem;
+  margin: clamp(3rem, 12vh, 8rem) auto;
+  line-height: 1.6;
+  color: var(--color-text-muted);
+}
+.support-page h1 {
+  font: normal clamp(2.5rem, 6vw, 4rem)/1.05 Georgia, serif;
+  letter-spacing: -0.05em;
+  color: var(--color-text);
+}
+.support-page a {
+  display: inline-block;
+  box-sizing: border-box;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  margin: 0.5rem 0;
+  border-radius: 2rem;
+  padding: 0.85rem 1.25rem;
+  background: var(--color-accent);
+  color: var(--color-surface);
+  text-underline-offset: 0.2em;
+}
+.support-links {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  padding: 1.5rem 0;
+  border-top: 1px solid var(--color-surface-light);
+}
+.support-links a {
+  color: var(--color-accent);
+}
