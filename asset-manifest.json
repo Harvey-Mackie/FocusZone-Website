@@ -1,21 +1,22 @@
 {
   "files": {
-    "main.css": "/FocusZone-Website/static/css/main.75be69e9.css",
-    "main.js": "/FocusZone-Website/static/js/main.a7dd23bb.js",
-    "static/js/453.576be6d2.chunk.js": "/FocusZone-Website/static/js/453.576be6d2.chunk.js",
-    "static/media/break.png": "/FocusZone-Website/static/media/break.5ad1dfe9e80a8b9425a6.png",
-    "static/media/resume.png": "/FocusZone-Website/static/media/resume.5bf5e33a8756c6303614.png",
-    "static/media/routine.png": "/FocusZone-Website/static/media/routine.8c0879f25c09c042079c.png",
-    "static/media/quick.png": "/FocusZone-Website/static/media/quick.5025ae2a0f46606e9227.png",
-    "static/media/selection.png": "/FocusZone-Website/static/media/selection.3930c8270bb0d08dcf2c.png",
-    "static/media/running.png": "/FocusZone-Website/static/media/running.8adef42817feb903f51d.png",
+    "main.css": "/FocusZone-Website/static/css/main.b02b5f3a.css",
+    "main.js": "/FocusZone-Website/static/js/main.33fba272.js",
+    "static/js/295.13e67323.chunk.js": "/FocusZone-Website/static/js/295.13e67323.chunk.js",
+    "static/media/break.png": "/FocusZone-Website/static/media/break.0d8483cc5d855652330f.png",
+    "static/media/lake.jpg": "/FocusZone-Website/static/media/lake.ac1d39548062bca7070d.jpg",
+    "static/media/routines.png": "/FocusZone-Website/static/media/routines.33c654eaf8ea8c72a84c.png",
+    "static/media/timer.png": "/FocusZone-Website/static/media/timer.240a68c94e1e16a0d91b.png",
+    "static/media/schedule.png": "/FocusZone-Website/static/media/schedule.872b59c516cb0a157e89.png",
+    "static/media/Serif.ttf": "/FocusZone-Website/static/media/Serif.6c23fd05fa455649afcf.ttf",
+    "static/media/Display.ttf": "/FocusZone-Website/static/media/Display.f4f261fe93b4e2bf9d6c.ttf",
     "index.html": "/FocusZone-Website/index.html",
-    "main.75be69e9.css.map": "/FocusZone-Website/static/css/main.75be69e9.css.map",
-    "main.a7dd23bb.js.map": "/FocusZone-Website/static/js/main.a7dd23bb.js.map",
-    "453.576be6d2.chunk.js.map": "/FocusZone-Website/static/js/453.576be6d2.chunk.js.map"
+    "main.b02b5f3a.css.map": "/FocusZone-Website/static/css/main.b02b5f3a.css.map",
+    "main.33fba272.js.map": "/FocusZone-Website/static/js/main.33fba272.js.map",
+    "295.13e67323.chunk.js.map": "/FocusZone-Website/static/js/295.13e67323.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.75be69e9.css",
-    "static/js/main.a7dd23bb.js"
+    "static/css/main.b02b5f3a.css",
+    "static/js/main.33fba272.js"
   ]
 }
